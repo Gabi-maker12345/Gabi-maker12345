@@ -42,3 +42,5 @@
 Dev full-stack. Front-end com Vue, React e Angular, 3D no browser com Three.js, back-end em Laravel 12, Java (Maven) e Python.
 
 > Todos os repositórios estão [aqui](https://github.com/Gabi-maker12345?tab=repositories).
+
+<!-- teste de contribuições 2026-12-02 -->
